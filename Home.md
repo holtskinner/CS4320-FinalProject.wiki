@@ -1,1 +1,3 @@
-Welcome to the CS4320-FinalProject wiki!
+# CS4320-FinalProject
+## Software Engineering Team 4
+Hofer, Skinner, Raza, Zhang, Rogers, Pudotha
