@@ -146,11 +146,11 @@ _Pudotha/Skinner_
 ---
 <!-- ## Functions -->
 
-# Database Structure
+# Database Structure (NoSQL)
 
 ![Database Diagram](./DatabaseRelations.jpg)
 
-# Database Creation Statements
+# MongoDB Creation Statements
 
 db.createCollection("Manifests")
 
