@@ -153,8 +153,11 @@ _Pudotha/Skinner_
 # Database Creation Statements
 
 db.createCollection("Manifests")
+
 db.createCollection("Fs.files")
+
 db.createCollection("Fs.chunks")
+
 db.createCollection("Users")
 
 ---
