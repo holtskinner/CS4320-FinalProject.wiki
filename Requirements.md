@@ -152,6 +152,12 @@ _Pudotha/Skinner_
 
 # MongoDB Creation Statements
 
+- These commands are to be used in the Mongo shell to initalize the database.
+  - The commands never need to be run, Mongo can handle not having these commands and will still work just fine.
+
+- Any operation that requires a collection where one does not exist will just create that collection.
+  - i.e. db.foo.insert({"name": "foo1"}) will create a collection foo if one does not already exist)
+
 db.createCollection("Manifests")
 
 db.createCollection("Fs.files")
